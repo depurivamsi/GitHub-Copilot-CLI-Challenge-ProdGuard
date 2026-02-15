@@ -1,0 +1,2 @@
+[console_scripts]
+prodguard = prodguard.cli:app

@@ -1,0 +1,12 @@
+README.md
+pyproject.toml
+prodguard/__init__.py
+prodguard/analyzer.py
+prodguard/cli.py
+prodguard/copilot.py
+prodguard/prompts.py
+prodguard.egg-info/PKG-INFO
+prodguard.egg-info/SOURCES.txt
+prodguard.egg-info/dependency_links.txt
+prodguard.egg-info/entry_points.txt
+prodguard.egg-info/top_level.txt

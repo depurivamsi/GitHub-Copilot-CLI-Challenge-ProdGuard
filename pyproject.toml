@@ -1,0 +1,7 @@
+[project]
+name = "prodguard"
+version = "0.1.0"
+description = "Ask before you break production"
+
+[project.scripts]
+prodguard = "prodguard.cli:app"
